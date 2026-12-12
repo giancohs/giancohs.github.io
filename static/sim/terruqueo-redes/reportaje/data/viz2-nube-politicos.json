@@ -1,0 +1,329 @@
+{
+  "id": "nube",
+  "titulo": "¿Qué palabras o términos son los más usados para atacar a políticos?",
+  "bajada": "En las más de 54.012 publicaciones dirigidas a figuras políticas, destacan \"castillo\", \"comunista\" y \"izquierda\".",
+  "fuente": "Datos analizados de X entre 2016 y 2026",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1IIIkK5a_ZFRwLpv5URTDQxuMbV2mRi5JJqaNfj_LP4Y/edit#gid=1916184174",
+  "filas": [
+    {
+      "palabra": "castillo",
+      "n": 5185
+    },
+    {
+      "palabra": "comunista",
+      "n": 4804
+    },
+    {
+      "palabra": "izquierda",
+      "n": 2955
+    },
+    {
+      "palabra": "caviares",
+      "n": 2826
+    },
+    {
+      "palabra": "país",
+      "n": 2408
+    },
+    {
+      "palabra": "keiko",
+      "n": 2380
+    },
+    {
+      "palabra": "rojos",
+      "n": 2364
+    },
+    {
+      "palabra": "gente",
+      "n": 1937
+    },
+    {
+      "palabra": "bermejo",
+      "n": 1863
+    },
+    {
+      "palabra": "delincuentes",
+      "n": 1834
+    },
+    {
+      "palabra": "peruanos",
+      "n": 1773
+    },
+    {
+      "palabra": "presidente",
+      "n": 1748
+    },
+    {
+      "palabra": "corrupto",
+      "n": 1735
+    },
+    {
+      "palabra": "congreso",
+      "n": 1716
+    },
+    {
+      "palabra": "gobierno",
+      "n": 1641
+    },
+    {
+      "palabra": "quieren",
+      "n": 1492
+    },
+    {
+      "palabra": "partido",
+      "n": 1412
+    },
+    {
+      "palabra": "sagasti",
+      "n": 1359
+    },
+    {
+      "palabra": "libre",
+      "n": 1348
+    },
+    {
+      "palabra": "voto",
+      "n": 1286
+    },
+    {
+      "palabra": "pueblo",
+      "n": 1283
+    },
+    {
+      "palabra": "miserable",
+      "n": 1246
+    },
+    {
+      "palabra": "sendero",
+      "n": 1197
+    },
+    {
+      "palabra": "pedro",
+      "n": 1175
+    },
+    {
+      "palabra": "votar",
+      "n": 1126
+    },
+    {
+      "palabra": "mierda",
+      "n": 1124
+    },
+    {
+      "palabra": "congresistas",
+      "n": 1103
+    },
+    {
+      "palabra": "preso",
+      "n": 1094
+    },
+    {
+      "palabra": "camarada",
+      "n": 1089
+    },
+    {
+      "palabra": "zurdos",
+      "n": 1088
+    },
+    {
+      "palabra": "fujimori",
+      "n": 1066
+    },
+    {
+      "palabra": "años",
+      "n": 1065
+    },
+    {
+      "palabra": "comunismo",
+      "n": 1052
+    },
+    {
+      "palabra": "democracia",
+      "n": 1049
+    },
+    {
+      "palabra": "policía",
+      "n": 1047
+    },
+    {
+      "palabra": "cerrón",
+      "n": 1024
+    },
+    {
+      "palabra": "asesinos",
+      "n": 1022
+    },
+    {
+      "palabra": "ignorante",
+      "n": 981
+    },
+    {
+      "palabra": "ladrón",
+      "n": 921
+    },
+    {
+      "palabra": "cárcel",
+      "n": 888
+    },
+    {
+      "palabra": "fraude",
+      "n": 885
+    },
+    {
+      "palabra": "elecciones",
+      "n": 860
+    },
+    {
+      "palabra": "movadef",
+      "n": 854
+    },
+    {
+      "palabra": "gracias",
+      "n": 806
+    },
+    {
+      "palabra": "cerron",
+      "n": 795
+    },
+    {
+      "palabra": "candidato",
+      "n": 789
+    },
+    {
+      "palabra": "luminoso",
+      "n": 789
+    },
+    {
+      "palabra": "pobre",
+      "n": 788
+    },
+    {
+      "palabra": "muerte",
+      "n": 776
+    },
+    {
+      "palabra": "golpista",
+      "n": 771
+    },
+    {
+      "palabra": "odio",
+      "n": 771
+    },
+    {
+      "palabra": "dina",
+      "n": 762
+    },
+    {
+      "palabra": "mendoza",
+      "n": 735
+    },
+    {
+      "palabra": "patria",
+      "n": 725
+    },
+    {
+      "palabra": "muertos",
+      "n": 718
+    },
+    {
+      "palabra": "roja",
+      "n": 712
+    },
+    {
+      "palabra": "mil",
+      "n": 702
+    },
+    {
+      "palabra": "filo",
+      "n": 700
+    },
+    {
+      "palabra": "manos",
+      "n": 698
+    },
+    {
+      "palabra": "abimael",
+      "n": 687
+    },
+    {
+      "palabra": "etc",
+      "n": 676
+    },
+    {
+      "palabra": "vizcarra",
+      "n": 673
+    },
+    {
+      "palabra": "político",
+      "n": 668
+    },
+    {
+      "palabra": "vida",
+      "n": 667
+    },
+    {
+      "palabra": "mrta",
+      "n": 653
+    },
+    {
+      "palabra": "senderistas",
+      "n": 653
+    },
+    {
+      "palabra": "basura",
+      "n": 646
+    },
+    {
+      "palabra": "amigos",
+      "n": 644
+    },
+    {
+      "palabra": "narco",
+      "n": 642
+    },
+    {
+      "palabra": "admirador",
+      "n": 639
+    },
+    {
+      "palabra": "hijos",
+      "n": 639
+    },
+    {
+      "palabra": "cara",
+      "n": 638
+    },
+    {
+      "palabra": "venezuela",
+      "n": 637
+    },
+    {
+      "palabra": "cobarde",
+      "n": 634
+    },
+    {
+      "palabra": "jamás",
+      "n": 626
+    },
+    {
+      "palabra": "favor",
+      "n": 620
+    },
+    {
+      "palabra": "mujer",
+      "n": 612
+    },
+    {
+      "palabra": "hdp",
+      "n": 611
+    },
+    {
+      "palabra": "sánchez",
+      "n": 589
+    },
+    {
+      "palabra": "vas",
+      "n": 589
+    }
+  ]
+}

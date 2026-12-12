@@ -1,0 +1,152 @@
+{
+  "id": "ranking",
+  "titulo_cantidad": "Las cuentas que más “terruquean”: por cantidad de publicaciones",
+  "titulo_alcance": "Las cuentas que más “terruquean”: por alcance",
+  "fuente": "Datos analizados de X entre 2016 y 2026",
+  "sheet_cantidad": "https://docs.google.com/spreadsheets/d/1IIIkK5a_ZFRwLpv5URTDQxuMbV2mRi5JJqaNfj_LP4Y/edit#gid=301536925",
+  "sheet_alcance": "https://docs.google.com/spreadsheets/d/1IIIkK5a_ZFRwLpv5URTDQxuMbV2mRi5JJqaNfj_LP4Y/edit#gid=1349961163",
+  "cantidad": [
+    {
+      "puesto": 1,
+      "cuenta": "@DanteBobadilla",
+      "author_handle": "DanteBobadilla",
+      "author_name": "Dante Bobadilla",
+      "valor": 658
+    },
+    {
+      "puesto": 2,
+      "cuenta": "@libertadorwari",
+      "author_handle": "libertadorwari",
+      "author_name": "Libertador wari🇵🇪",
+      "valor": 386
+    },
+    {
+      "puesto": 3,
+      "cuenta": "@apranorte",
+      "author_handle": "apranorte",
+      "author_name": "Apra",
+      "valor": 385
+    },
+    {
+      "puesto": 4,
+      "cuenta": "@Cheyon1234",
+      "author_handle": "Cheyon1234",
+      "author_name": "Cheyon",
+      "valor": 377
+    },
+    {
+      "puesto": 5,
+      "cuenta": "@marcialrojo",
+      "author_handle": "marcialrojo",
+      "author_name": "Un rojo de derecha",
+      "valor": 368
+    },
+    {
+      "puesto": 6,
+      "cuenta": "@Christiankano2",
+      "author_handle": "Christiankano2",
+      "author_name": "Christian kano",
+      "valor": 351
+    },
+    {
+      "puesto": 7,
+      "cuenta": "@gladycilla58",
+      "author_handle": "gladycilla58",
+      "author_name": "Gladycilla58",
+      "valor": 319
+    },
+    {
+      "puesto": 8,
+      "cuenta": "@subiru45",
+      "author_handle": "subiru45",
+      "author_name": "Subiru",
+      "valor": 313
+    },
+    {
+      "puesto": 9,
+      "cuenta": "@Anchebiondi",
+      "author_handle": "Anchebiondi",
+      "author_name": "Angelina",
+      "valor": 305
+    },
+    {
+      "puesto": 10,
+      "cuenta": "@adama1821",
+      "author_handle": "adama1821",
+      "author_name": "Adama",
+      "valor": 294
+    }
+  ],
+  "alcance": [
+    {
+      "puesto": 1,
+      "cuenta": "@alvarosarco",
+      "author_handle": "alvarosarco",
+      "author_name": "Álvaro Sarco 🇵🇪",
+      "valor": 1460239
+    },
+    {
+      "puesto": 2,
+      "cuenta": "@DanteBobadilla",
+      "author_handle": "DanteBobadilla",
+      "author_name": "Dante Bobadilla",
+      "valor": 1362761
+    },
+    {
+      "puesto": 3,
+      "cuenta": "@justicierope",
+      "author_handle": "justicierope",
+      "author_name": "🦇 El Justiciero",
+      "valor": 647610
+    },
+    {
+      "puesto": 4,
+      "cuenta": "@PolloFarsantePe",
+      "author_handle": "PolloFarsantePe",
+      "author_name": "Beto Ortiz",
+      "valor": 446340
+    },
+    {
+      "puesto": 5,
+      "cuenta": "@JackyMc10",
+      "author_handle": "JackyMc10",
+      "author_name": "Jacky Mc10",
+      "valor": 427916
+    },
+    {
+      "puesto": 6,
+      "cuenta": "@miilitamercedes",
+      "author_handle": "miilitamercedes",
+      "author_name": "𝕸𝖎𝖑𝖆𝖌𝖗𝖎𝖙𝖔𝖘",
+      "valor": 381928
+    },
+    {
+      "puesto": 7,
+      "cuenta": "@PasquinDeM",
+      "author_handle": "PasquinDeM",
+      "author_name": "ℙ𝕒𝕤𝕢𝕦𝕚𝕟 𝕕𝕖 𝕄𝕚𝕖𝕣𝕔𝕠𝕝𝕖𝕤",
+      "valor": 366617
+    },
+    {
+      "puesto": 8,
+      "cuenta": "@FASHIONISTA1K",
+      "author_handle": "FASHIONISTA1K",
+      "author_name": "Fashionista1k desde New York 🗽",
+      "valor": 364161
+    },
+    {
+      "puesto": 9,
+      "cuenta": "@paisencaos",
+      "author_handle": "paisencaos",
+      "author_name": "Jose Delgado🇵🇪🇺🇸",
+      "valor": 353837
+    },
+    {
+      "puesto": 10,
+      "cuenta": "@cesarcombina",
+      "author_handle": "cesarcombina",
+      "author_name": "César Combina",
+      "valor": 353158
+    }
+  ]
+}

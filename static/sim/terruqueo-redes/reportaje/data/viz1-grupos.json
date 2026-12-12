@@ -1,0 +1,49 @@
+{
+  "id": "grupos",
+  "titulo": "La práctica conocida como “terruqueo” se dirige principalmente a políticos",
+  "bajada": "En las más de 107 mil publicaciones analizadas, el grupo más atacado son las figuras políticas.",
+  "fuente": "Datos analizados de X entre 2016 y 2026",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1IIIkK5a_ZFRwLpv5URTDQxuMbV2mRi5JJqaNfj_LP4Y/edit#gid=1193741644",
+  "filas": [
+    {
+      "grupo": "Políticos",
+      "publicaciones": 54012
+    },
+    {
+      "grupo": "Otros",
+      "publicaciones": 26416
+    },
+    {
+      "grupo": "Manifestantes",
+      "publicaciones": 15703
+    },
+    {
+      "grupo": "Organizaciones civiles, activistas o defensores de DDHH",
+      "publicaciones": 3997
+    },
+    {
+      "grupo": "Prensa",
+      "publicaciones": 2903
+    },
+    {
+      "grupo": "Funcionarios públicos",
+      "publicaciones": 1896
+    },
+    {
+      "grupo": "Autoridades electorales",
+      "publicaciones": 982
+    },
+    {
+      "grupo": "Estudiantes y universidades",
+      "publicaciones": 891
+    },
+    {
+      "grupo": "Víctimas y deudos",
+      "publicaciones": 379
+    },
+    {
+      "grupo": "Instituciones de memoria",
+      "publicaciones": 161
+    }
+  ]
+}
