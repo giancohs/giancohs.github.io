@@ -1,0 +1,203 @@
+{
+  "titulo": "Los tipos de calificativos y palabras más usadas al terruquear en redes sociales",
+  "fuente": "Datos analizados de X entre 2016 y 2026",
+  "nota": "Posts en los que aparece el término. Un mismo post puede contar en más de una palabra.",
+  "categorias": [
+    {
+      "clave": "deshumanizacion",
+      "nombre": "Deshumanización",
+      "terminos": [
+        {
+          "etiqueta": "burro",
+          "posts": 729
+        },
+        {
+          "etiqueta": "parásito",
+          "posts": 709
+        },
+        {
+          "etiqueta": "rata",
+          "posts": 550
+        },
+        {
+          "etiqueta": "asno",
+          "posts": 355
+        },
+        {
+          "etiqueta": "bestia",
+          "posts": 351
+        },
+        {
+          "etiqueta": "animal",
+          "posts": 348
+        },
+        {
+          "etiqueta": "perro",
+          "posts": 347
+        },
+        {
+          "etiqueta": "salvaje",
+          "posts": 237
+        },
+        {
+          "etiqueta": "cerdo",
+          "posts": 166
+        },
+        {
+          "etiqueta": "cucaracha",
+          "posts": 107
+        },
+        {
+          "etiqueta": "garrapata",
+          "posts": 69
+        },
+        {
+          "etiqueta": "gusano",
+          "posts": 55
+        },
+        {
+          "etiqueta": "hiena",
+          "posts": 45
+        },
+        {
+          "etiqueta": "alimaña",
+          "posts": 21
+        }
+      ]
+    },
+    {
+      "clave": "racismo",
+      "nombre": "Racismo",
+      "terminos": [
+        {
+          "etiqueta": "cojudigno",
+          "posts": 191
+        },
+        {
+          "etiqueta": "cholo",
+          "posts": 157
+        },
+        {
+          "etiqueta": "serrano",
+          "posts": 96
+        },
+        {
+          "etiqueta": "indio",
+          "posts": 60
+        },
+        {
+          "etiqueta": "motoso",
+          "posts": 9
+        },
+        {
+          "etiqueta": "mono con metralleta",
+          "posts": 6
+        }
+      ]
+    },
+    {
+      "clave": "ejecucion",
+      "nombre": "Pedido de ejecución extrajudicial",
+      "terminos": [
+        {
+          "etiqueta": "exterminar",
+          "posts": 85
+        },
+        {
+          "etiqueta": "al paredón",
+          "posts": 15
+        },
+        {
+          "etiqueta": "a la fosa",
+          "posts": 13
+        },
+        {
+          "etiqueta": "que los maten",
+          "posts": 11
+        },
+        {
+          "etiqueta": "que se mueran",
+          "posts": 9
+        },
+        {
+          "etiqueta": "fusilar",
+          "posts": 7
+        },
+        {
+          "etiqueta": "hay que matar",
+          "posts": 2
+        },
+        {
+          "etiqueta": "ojalá mueran",
+          "posts": 2
+        },
+        {
+          "etiqueta": "matar de un balazo",
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "clave": "groseria",
+      "nombre": "Grosería",
+      "terminos": [
+        {
+          "etiqueta": "mierda",
+          "posts": 2815
+        },
+        {
+          "etiqueta": "hdp",
+          "posts": 1525
+        },
+        {
+          "etiqueta": "cojudo",
+          "posts": 1158
+        },
+        {
+          "etiqueta": "carajo",
+          "posts": 905
+        },
+        {
+          "etiqueta": "ctm",
+          "posts": 742
+        },
+        {
+          "etiqueta": "joder",
+          "posts": 672
+        },
+        {
+          "etiqueta": "huevón",
+          "posts": 568
+        },
+        {
+          "etiqueta": "puta",
+          "posts": 521
+        },
+        {
+          "etiqueta": "concha",
+          "posts": 441
+        },
+        {
+          "etiqueta": "culo",
+          "posts": 194
+        },
+        {
+          "etiqueta": "ptm",
+          "posts": 178
+        },
+        {
+          "etiqueta": "pendejo",
+          "posts": 164
+        },
+        {
+          "etiqueta": "maricón",
+          "posts": 115
+        },
+        {
+          "etiqueta": "hijo de perra",
+          "posts": 38
+        }
+      ]
+    }
+  ]
+}
