@@ -1,6 +1,7 @@
 {
   "id": "galeria",
   "fuente": "Datos analizados de X entre 2016 y 2026",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/100yDNojPodTYVDVtuXwsdL-L0FDqnlhkDic9qvbhbPI/edit",
   "cuentas": [
     {
       "id": "rospigliosi",
@@ -37,9 +38,31 @@
       "label": "Moyano",
       "handle": "marthamoyano",
       "n": 17
+    },
+    {
+      "id": "lopezaliaga",
+      "label": "López Aliaga",
+      "handle": "rlopezaliaga1",
+      "n": 9
     }
   ],
   "posts": [
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "2063282834064732244",
+      "url": "https://x.com/rlopezaliaga1/status/2063282834064732244",
+      "text": "🇵🇪 Antes de votar el domingo, tienes que saber esto.\n\n· FENATEP es la Federación Nacional de Trabajadores en la Educación del Perú. Fue fundada por dirigentes del Movadef, el brazo político de Sendero Luminoso.\n\n· Roberto Sánchez firmó un acuerdo con FENATEP el 12 de mayo de 2026. El documento dice textualmente: “Se impulsará la libertad de Pedro Castillo y demás luchadores privados de su libertad.”\n\n· A cambio, FENATEP se comprometió a entregar el voto magisterial a Sánchez en segunda vuelta.\n\n· En diciembre de 2024, la Corte Suprema disolvió el Movadef por acreditar su origen senderista y sentenció a sus miembros a entre 16 y 23 años de prisión.\n\n· Estas son las personas vinculadas al Movadef que ya tienen escaño en el nuevo Congreso gracias a las listas de Juntos por el Perú:\n\n· César Tito Rojas — Diputado electo por Puno. Fundador del Movadef. Exlíder del Fenatep.\n\n· Moisés Chipana Chipana — Senador electo. Reemplazó a Pedro Castillo en la presidencia del Fenatep en 2020.\n\n· Íber Maraví — Senador electo. Investigado por vínculos con estructuras ligadas al terrorismo.\n\n· Andrés Ramos — Diputado electo por Apurímac. Vinculado al Conare, organización hermana del Movadef.\n\n· Guillermo Bermejo — Sentenciado por afiliación terrorista. Desde el penal instruyó a sus seguidores a votar por Sánchez.\n\n· El vocero legal de Juntos por el Perú defendió públicamente la presencia de estos personajes. Dijo que “tienen derecho a la participación política.”\n\nEl domingo decides. 🇵🇪",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2026-06-06",
+      "period_id": "P6",
+      "likes": 8277,
+      "retweets": 3182,
+      "replies": 587,
+      "views": 0
+    },
     {
       "cuenta_id": "chavez",
       "cuenta_label": "Chávez",
@@ -423,6 +446,22 @@
       "retweets": 10,
       "replies": 9,
       "views": 942
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1985976273177329960",
+      "url": "https://x.com/rlopezaliaga1/status/1985976273177329960",
+      "text": "LA IZQUIERDA DEL M.A.L ..! MENTIROSA, ASESINA Y LADRONA..! NO MÁS TERRORISTAS NI CAVIARES EN NUESTRO PERÚ..! VENEZUELA Y CUBA, SUS REFERENTES, SON NARCODICTADURAS OPRESORAS..! https://t.co/YPf5hwg4cS",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2025-11-05",
+      "period_id": "P5",
+      "likes": 1095,
+      "retweets": 341,
+      "replies": 181,
+      "views": 20065
     },
     {
       "cuenta_id": "rospigliosi",
@@ -3465,6 +3504,22 @@
       "views": 0
     },
     {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1394739256007008260",
+      "url": "https://x.com/rlopezaliaga1/status/1394739256007008260",
+      "text": "INDULTO AL ASESINO DE POLICÍAS INDEFENSOS Y REDUCIDOS ANTAURO HUMALA..! TAMBIÉN PARA ASESINO TERRORISTA ABIMAEL GUZMÁN, DE HECHO. https://t.co/EsOXtzaucu",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-05-18",
+      "period_id": "P3",
+      "likes": 897,
+      "retweets": 351,
+      "replies": 103,
+      "views": 0
+    },
+    {
       "cuenta_id": "alcorta",
       "cuenta_label": "Alcorta",
       "id": "1394433890840940544",
@@ -3542,6 +3597,22 @@
       "likes": 37,
       "retweets": 10,
       "replies": 1,
+      "views": 0
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1391949784341229573",
+      "url": "https://x.com/rlopezaliaga1/status/1391949784341229573",
+      "text": "Amenaza de muerte al estilo terrorista..! Seguiré diciendo la verdad sobre el COMUNISMO tipo Venezuela o Cuba que quieren implantar en nuestro país. No podrán callarme, miserables...!",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-05-11",
+      "period_id": "P3",
+      "likes": 1560,
+      "retweets": 468,
+      "replies": 187,
       "views": 0
     },
     {
@@ -3641,6 +3712,22 @@
       "views": 0
     },
     {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1385280596864344068",
+      "url": "https://x.com/rlopezaliaga1/status/1385280596864344068",
+      "text": "Hoy recordamos el heroico y valeroso rescate de la operación #ChavínDeHuántar a los rehenes capturados por el grupo terrorista MRTA. Nuestra historia demuestra el peligro que pueden ocasionar los grupos con ideologías comunistas, esto no se debe repetir. Amemos a nuestro país. 🇵🇪 https://t.co/AjfYOn9lBm",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-04-22",
+      "period_id": "P3",
+      "likes": 4361,
+      "retweets": 1059,
+      "replies": 124,
+      "views": 0
+    },
+    {
       "cuenta_id": "tubino",
       "cuenta_label": "Tubino",
       "id": "1384619350523473924",
@@ -3734,6 +3821,38 @@
       "likes": 210,
       "retweets": 131,
       "replies": 36,
+      "views": 0
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1377712427714945026",
+      "url": "https://x.com/rlopezaliaga1/status/1377712427714945026",
+      "text": "Yonhy Lescano favoreció a la “liberación de 4 mil terroristas” - La Razón https://t.co/KDu4kqEFJZ",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-04-01",
+      "period_id": "P3",
+      "likes": 1739,
+      "retweets": 732,
+      "replies": 170,
+      "views": 0
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1377270069579952132",
+      "url": "https://x.com/rlopezaliaga1/status/1377270069579952132",
+      "text": "Sagasti es TERRUCO...! QUE MÁS EVIDENCIA..! No desmoralizar a ASESINOS TERRORISTAS...! Da ASCO..!",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-03-31",
+      "period_id": "P3",
+      "likes": 1296,
+      "retweets": 368,
+      "replies": 213,
       "views": 0
     },
     {
@@ -3862,6 +3981,38 @@
       "likes": 24,
       "retweets": 14,
       "replies": 2,
+      "views": 0
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1361767558009995272",
+      "url": "https://x.com/rlopezaliaga1/status/1361767558009995272",
+      "text": "Candidato Yonhy Lescano debe deslindar vínculo con el terrorista Abimael Guzmán - La Razón https://t.co/aCpc9Gc0lG",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-02-16",
+      "period_id": "P3",
+      "likes": 1224,
+      "retweets": 427,
+      "replies": 84,
+      "views": 0
+    },
+    {
+      "cuenta_id": "lopezaliaga",
+      "cuenta_label": "López Aliaga",
+      "id": "1361556246151725057",
+      "url": "https://x.com/rlopezaliaga1/status/1361556246151725057",
+      "text": "LAMENTABLE DECLARACIÓN DE DE SOTO SOBRE SENDERO LUMINOSO: NO SON TERRUCOS.. SON “GUERRILLEROS”...! GRAVÍSIMA OFENSA A LOS MILES DE PERUANOS ASESINADOS POR DELINCUENTES TERRORISTAS..! https://t.co/U8ZkP9gw1d",
+      "author_handle": "rlopezaliaga1",
+      "author_name": "Rafael López Aliaga",
+      "author_verified": "False",
+      "fecha_publicacion": "2021-02-16",
+      "period_id": "P3",
+      "likes": 1688,
+      "retweets": 453,
+      "replies": 133,
       "views": 0
     },
     {

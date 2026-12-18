@@ -1,7 +1,8 @@
 {
   "id": "grupos",
-  "titulo": "La práctica conocida como “terruqueo” se dirige principalmente a políticos",
-  "bajada": "En las más de 107 mil publicaciones analizadas, el grupo más atacado son las figuras políticas.",
+  "titulo": "La práctica conocida como \"terruqueo\" se dirige principalmente a políticos",
+  "bajada": "De las más de 107 mil publicaciones, se identificó que el 78,2% fue dirigido a políticos, manifestantes, organizaciones civiles, entre otros.",
+  "nota": "De las más de 107 mil publicaciones, se identificó que el 78,2% fue dirigido a políticos, manifestantes, organizaciones civiles, entre otros.",
   "fuente": "Datos analizados de X entre 2016 y 2026",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1IIIkK5a_ZFRwLpv5URTDQxuMbV2mRi5JJqaNfj_LP4Y/edit#gid=1193741644",
   "filas": [
@@ -10,16 +11,16 @@
       "publicaciones": 54012
     },
     {
-      "grupo": "Otros",
-      "publicaciones": 26416
-    },
-    {
       "grupo": "Manifestantes",
       "publicaciones": 15703
     },
     {
       "grupo": "Organizaciones civiles, activistas o defensores de DDHH",
       "publicaciones": 3997
+    },
+    {
+      "grupo": "Otros grupos atacados",
+      "publicaciones": 3022
     },
     {
       "grupo": "Prensa",
@@ -45,5 +46,9 @@
       "grupo": "Instituciones de memoria",
       "publicaciones": 161
     }
-  ]
+  ],
+  "sin_identificar": {
+    "etiqueta": "Posts en los que no se pudo identificar el grupo atacado",
+    "publicaciones": 23394
+  }
 }
